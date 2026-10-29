@@ -1,0 +1,19 @@
+{
+    "Concesionario":{
+        "coche":[
+    
+            {
+                "id": "c1",
+                "marca": "toyota",
+                "modelo": "corola",
+                "electrico": "falso"
+            },
+            {
+                "id": "c2",
+                "marca": "tesla",
+                "modelo": "model 3",
+                "electrico": "true"
+            }   
+        ]    
+    }
+}
