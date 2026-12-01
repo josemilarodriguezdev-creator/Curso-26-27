@@ -1,0 +1,155 @@
+<!-- Declara que el documento utiliza HTML5. -->
+<!DOCTYPE html>
+<!-- Elemento raíz; lang="es" indica que la página está en español. -->
+<html lang="es">
+<head>
+  <!-- Metadatos, título de la pestaña y enlace al archivo CSS. -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catálogo y comparador de componentes de hardware para montar o mejorar tu PC.">
+  <title>HardwareHub | Catálogo de componentes</title>
+  <link rel="stylesheet" href="actividad2.css">
+</head>
+<body>
+  <!-- Todo el contenido visible de la web se encuentra dentro de body. -->
+  <!-- CABECERA: nombre del catálogo y texto introductorio. -->
+  <header class="site-header">
+    <div class="brand">
+      <p class="brand-mark" aria-hidden="true">HH</p>
+      <div>
+        <p class="eyebrow">TU TIENDA DE TECNOLOGÍA</p>
+        <h1>Hardware<span>Hub</span></h1>
+      </div>
+    </div>
+    <p class="header-subtitle">Encuentra los componentes ideales para tu próximo PC.</p>
+  </header>
+
+  <!-- NAVEGACIÓN: enlaces para saltar a las secciones de la página. -->
+  <nav class="main-nav" aria-label="Navegación principal">
+    <ul>
+      <li><a href="#inicio" class="active">Catálogo</a></li>
+      <li><a href="#procesadores">Procesadores</a></li>
+      <li><a href="#graficas">Tarjetas gráficas</a></li>
+      <li><a href="#memoria">Memoria y almacenamiento</a></li>
+      <li><a href="#comparar">Comparar</a></li>
+    </ul>
+  </nav>
+
+  <!-- CONTENIDO PRINCIPAL de la página. -->
+  <main id="inicio">
+    <!-- INTRODUCCIÓN: presenta el catálogo y enlaza con los productos. -->
+    <section class="intro" aria-labelledby="intro-title">
+      <div>
+        <p class="eyebrow">CATÁLOGO DE COMPONENTES</p>
+        <h2 id="intro-title">Potencia tu próximo montaje</h2>
+        <p>Compara características, consulta especificaciones y elige el hardware que mejor se adapta a ti.</p>
+      </div>
+      <a class="outline-link" href="#productos">Explorar productos <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <!-- RESUMEN: número de productos y aviso sobre los precios orientativos. -->
+    <section class="filter-summary" aria-label="Resumen del catálogo">
+      <div><span class="summary-number">03</span><span class="summary-label">Componentes destacados</span></div>
+      <div><span class="summary-dot"></span><span class="summary-label">Selección para gaming y productividad</span></div>
+      <p>Precios orientativos de ejemplo</p>
+    </section>
+
+    <!-- CATÁLOGO: sección que contiene las tarjetas de componentes. -->
+    <section class="products-section" id="productos" aria-labelledby="products-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">SELECCIÓN HARDWAREHUB</p>
+          <h2 id="products-title">Componentes destacados</h2>
+        </div>
+        <span class="results-count">3 productos</span>
+      </div>
+
+      <!-- Flexbox organiza las tarjetas y permite que salten a otra línea. -->
+      <div class="product-grid">
+        <!-- TARJETA 1: información del procesador AMD. -->
+        <article class="product-card" id="procesadores">
+          <!-- FIGURE agrupa la fotografía del producto y su pie descriptivo. -->
+          <figure class="product-visual visual-cpu">
+            <span class="category-tag">PROCESADOR</span>
+            <img src="https://www.sb-computers.co.uk/user/products/large/Images/Processors/AMDRyzen/ryzen7%207th%20gen.png" alt="Ilustración representativa de un procesador" loading="lazy">
+            <figcaption>Rendimiento para gaming y creación</figcaption>
+          </figure>
+          <div class="product-content">
+            <div class="product-topline"><span class="status in-stock">● En stock</span><span class="rating">★★★★★ <small>4,8</small></span></div>
+            <h3>AMD Ryzen 7 7800X3D</h3>
+            <p class="product-description">Procesador de alto rendimiento, ideal para equipos gaming exigentes.</p>
+            <div class="spec-pills"><span>8 núcleos</span><span>AM5</span><span>Gaming</span></div>
+            <!-- DETAILS/SUMMARY permite desplegar especificaciones adicionales. -->
+          <details>
+              <summary>Ver especificaciones</summary>
+              <dl class="spec-list"><dt>Núcleos / hilos</dt><dd>8 / 16</dd><dt>Socket</dt><dd>AM5</dd><dt>Uso recomendado</dt><dd>Gaming de alto rendimiento</dd></dl>
+            </details>
+            <p class="updated">Precio actualizado: <time datetime="2026-10-29">29/10/2026</time></p>
+            <!-- Precio y botón para añadir o quitar el producto del comparador. -->
+          <div class="card-bottom"><p class="price">389,90 €</p><button type="button" class="button button-primary" data-product="AMD Ryzen 7 7800X3D">Añadir a comparar <span aria-hidden="true">+</span></button></div>
+          </div>
+        </article>
+
+        <!-- TARJETA 2: información de la tarjeta gráfica NVIDIA. -->
+        <article class="product-card" id="graficas">
+          <figure class="product-visual visual-gpu">
+            <span class="category-tag">TARJETA GRÁFICA</span>
+            <img src="https://dlcdnwebimgs.asus.com/gain/30a18e24-a29c-4941-9a29-ba97bb519804/w692" alt="Ilustración representativa de una tarjeta gráfica" loading="lazy">
+            <figcaption>Gráficos fluidos y gran potencia</figcaption>
+          </figure>
+          <div class="product-content">
+            <div class="product-topline"><span class="status in-stock">● En stock</span><span class="rating">★★★★★ <small>4,7</small></span></div>
+            <h3>NVIDIA GeForce RTX 4070 SUPER</h3>
+            <p class="product-description">Una opción equilibrada para jugar a alta resolución y crear contenido.</p>
+            <div class="spec-pills"><span>12 GB VRAM</span><span>DLSS</span><span>Ray tracing</span></div>
+            <details>
+              <summary>Ver especificaciones</summary>
+              <dl class="spec-list"><dt>Memoria</dt><dd>12 GB GDDR6X</dd><dt>Interfaz</dt><dd>PCI Express</dd><dt>Uso recomendado</dt><dd>Gaming y creación de contenido</dd></dl>
+            </details>
+            <p class="updated">Precio actualizado: <time datetime="2026-10-29">29/10/2026</time></p>
+            <div class="card-bottom"><p class="price">649,90 €</p><button type="button" class="button button-primary" data-product="NVIDIA GeForce RTX 4070 SUPER">Añadir a comparar <span aria-hidden="true">+</span></button></div>
+          </div>
+        </article>
+
+
+
+        <!-- TARJETA 3: información de la unidad SSD Samsung. -->
+        <article class="product-card">
+          <figure class="product-visual visual-ssd">
+            <span class="category-tag">ALMACENAMIENTO</span>
+            <img src="https://images.samsung.com/is/image/samsung/p6pim/es/mz-v9p1t0bw/gallery/es-990pro-nvme-m2-ssd-mz-v9p1t0bw-534283412?$1164_776_PNG$" alt="Ilustración representativa de una unidad SSD" loading="lazy">
+            <figcaption>Arranques y cargas más rápidos</figcaption>
+          </figure>
+          <div class="product-content">
+            <div class="product-topline"><span class="status offer">Oferta</span><span class="rating">★★★★★ <small>4,8</small></span></div>
+            <h3>Samsung 990 PRO NVMe</h3>
+            <p class="product-description">Unidad SSD compacta y veloz para sistema operativo, juegos y archivos.</p>
+            <div class="spec-pills"><span>1 TB</span><span>NVMe</span><span>M.2</span></div>
+            <details>
+              <summary>Ver especificaciones</summary>
+              <dl class="spec-list"><dt>Capacidad</dt><dd>1 TB</dd><dt>Interfaz</dt><dd>PCIe 4.0 NVMe</dd><dt>Formato</dt><dd>M.2 2280</dd></dl>
+            </details>
+            <p class="updated">Precio actualizado: <time datetime="2026-10-29">29/10/2026</time></p>
+            <div class="card-bottom"><p class="price">99,90 € <del>129,90 €</del></p><button type="button" class="button button-primary" data-product="Samsung 990 PRO NVMe">Añadir a comparar <span aria-hidden="true">+</span></button></div>
+          </div>
+        </article>
+
+
+
+
+      </div>
+    </section>
+
+    
+  </main>
+
+  <!-- PIE DE PÁGINA: créditos y aviso del catálogo demostrativo. -->
+  <footer class="site-footer">
+    <div class="footer-brand"><strong>Hardware<span>Hub</span></strong><p>Tu próximo PC empieza aquí.</p></div>
+    <p><small>Proyecto educativo de HTML semántico y CSS Flexbox. Marcas y precios utilizados como ejemplo; verifica la disponibilidad y los precios reales antes de comprar.</small></p>
+    <p class="copyright"><small>© 2026 HardwareHub · Catálogo demostrativo</small></p>
+  </footer>
+
+<p class="volver"><a href="index.html">← Volver al inicio</a></p>
+</body>
+</html>

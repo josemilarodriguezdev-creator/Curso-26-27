@@ -1,0 +1,65 @@
+#ficha-destacada{
+    max-width: 400px;
+    background-color: rgb(185, 185, 216);
+    border: 2px solid gray;
+    border-radius: 5px;
+    padding: 20px;
+}
+
+.dato-tecnico{
+margin-bottom:8px;
+padding-left: 12px;
+color: rgb(36, 34, 32);
+}
+
+.btn-comprar{
+
+text-decoration: none;
+color: blanchedalmond;
+padding: 10px 20px;
+border-radius: 5px;
+display: inline-block;
+background-color: rgb(189, 117, 223);
+
+}
+
+a:hover{
+
+background-color: rgb(127, 62, 189);
+transition: background-color 0.3s ease ;
+
+}
+
+li:first-child{
+
+font-weight: bold;
+
+}
+
+li:last-child{
+
+background-color: rgb(255, 0, 149);
+
+}
+
+input:focus{
+   
+    outline: 2px solid rgb(197, 13, 105);
+    outline-offset: 0.5px;
+
+}
+
+input:checked{
+
+accent-color:rgb(255, 0, 128);
+
+}
+
+
+h3::before{
+
+content:🕹️;
+color: aquamarine;
+margin-right: 5px;
+
+}

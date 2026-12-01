@@ -1,0 +1,298 @@
+
+/* =====================================
+   1. VARIABLES DE COLORES
+   ===================================== */
+:root {
+    --navy: #17213a;
+    --primary: #625cf4;
+    --mint: #79e0c2;
+    --text: #202b40;
+    --muted: #68758b;
+    --line: #e5eaf2;
+    --background: #f4f6fb;
+}
+
+/* =====================================
+   2. ESTILOS GENERALES
+   ===================================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background: var(--background);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* =====================================
+   3. CABECERA
+   ===================================== */
+.site-header {
+    padding: 2rem;
+    background: var(--navy);
+    color: white;
+}
+
+.site-header h1 {
+    font-size: 2.5rem;
+}
+
+.site-header p {
+    color: #c6d0e1;
+}
+
+.site-header .eyebrow {
+    color: var(--mint);
+}
+
+/* Textos pequeños destacados */
+.eyebrow,
+.card-label {
+    font-size: .75rem;
+    font-weight: bold;
+    letter-spacing: .1em;
+}
+
+/* =====================================
+   4. DISTRIBUCIÓN PRINCIPAL
+   ===================================== */
+.page-layout {
+    display: grid;
+    grid-template-columns: 1fr 270px;
+    grid-template-areas: "contenido menu";
+    gap: 2rem;
+    max-width: 1400px;
+    margin: auto;
+    padding: 2rem;
+}
+
+
+/* =====================================
+   5. MENÚ LATERAL (ASIDE)
+   ===================================== */
+.sidebar {
+    grid-area: menu;
+    position: sticky;
+    top: 1rem;
+    align-self: start;
+    padding: 1.25rem;
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 1rem;
+}
+
+/* Información del alumno */
+.student-card {
+    display: flex;
+    align-items: center;
+    gap: .8rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--line);
+}
+
+.avatar {
+    display: grid;
+    place-items: center;
+    width: 2.8rem;
+    height: 2.8rem;
+    background: #e9eaff;
+    color: var(--primary);
+    border-radius: .9rem;
+    font-weight: bold;
+}
+
+/* Enlaces del menú */
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar nav h2,
+.resources h2 {
+    margin: 1rem 0 .7rem;
+    font-size: .9rem;
+}
+
+.sidebar nav a {
+    display: block;
+    padding: .7rem;
+    border-radius: .6rem;
+    font-size: .9rem;
+    transition: background .2s, color .2s;
+}
+
+.sidebar nav a:hover {
+    background: #f0f0ff;
+    color: var(--primary);
+}
+
+.sidebar nav a span {
+    color: var(--primary);
+    font-weight: bold;
+}
+
+/* Recursos externos */
+.resources {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .7rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--line);
+}
+
+.resources h2 {
+    width: 100%;
+}
+
+.resources a,
+.student-card p {
+    color: var(--muted);
+    font-size: .85rem;
+}
+
+/* =====================================
+   6. CONTENIDO PRINCIPAL
+   ===================================== */
+.content {
+    grid-area: contenido;
+    min-width: 0;
+}
+
+/* Presentación */
+.welcome {
+    padding: 2rem;
+    background: linear-gradient(125deg, #e9eaff, #e1fbf2);
+    border-radius: 1rem;
+}
+
+.welcome h2 {
+    margin: .5rem 0;
+    font-size: 2rem;
+}
+
+.welcome p {
+    color: var(--muted);
+}
+
+/* =====================================
+   7. TARJETAS DE ACTIVIDADES
+   ===================================== */
+.activity-list {
+    display: grid;
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.activity-card {
+    display: flex;
+    gap: 1rem;
+    padding: 1.3rem;
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 1rem;
+    transition: transform .2s;
+}
+
+.activity-card:hover {
+    transform: translateY(-3px);
+}
+
+.activity-number {
+    display: grid;
+    place-items: center;
+    width: 3.2rem;
+    height: 3.2rem;
+    flex-shrink: 0;
+    background: var(--navy);
+    color: var(--mint);
+    border-radius: .9rem;
+    font-weight: bold;
+}
+
+.activity-card h3 {
+    font-size: 1.2rem;
+}
+
+.activity-card p {
+    margin: .4rem 0;
+    color: var(--muted);
+    font-size: .9rem;
+}
+
+.activity-card a {
+    color: var(--primary);
+    font-weight: bold;
+}
+
+/* =====================================
+   8. EXPLICACIÓN DE LOS ESTILOS
+   ===================================== */
+.style-note {
+    padding: 1.4rem;
+    background: white;
+    border: 1px solid #dfe3fa;
+    border-radius: 1rem;
+}
+
+.style-note h2 {
+    font-size: 1.1rem;
+}
+
+.style-note p {
+    margin-top: .5rem;
+    color: var(--muted);
+    font-size: .9rem;
+}
+
+.style-note code {
+    padding: .1rem .3rem;
+    background: #f0f1f7;
+    border-radius: .3rem;
+}
+
+/* =====================================
+   9. PIE DE PÁGINA
+   ===================================== */
+.site-footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 1.4rem 2rem;
+    background: var(--navy);
+    color: white;
+}
+
+.site-footer small {
+    color: #c6d0e1;
+}
+
+/* =====================================
+   10. DISEÑO ADAPTABLE (MÓVILES)
+   ===================================== */
+@media (max-width: 760px) {
+    .page-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        position: static;
+    }
+}
+
+@media (max-width: 420px) {
+    .site-header h1 {
+        font-size: 2rem;
+    }
+
+    .site-footer {
+        flex-direction: column;
+    }
+}

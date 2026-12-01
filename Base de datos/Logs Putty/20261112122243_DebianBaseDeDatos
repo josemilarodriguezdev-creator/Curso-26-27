@@ -1,0 +1,115 @@
+=~=~=~=~=~=~=~=~=~=~=~= PuTTY log 2026.11.12 12:22:43 =~=~=~=~=~=~=~=~=~=~=~=
+login as: usuario
+usuario@127.0.0.2's password: 
+Linux PC08 6.12.107+deb13-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.12.107-1 (2026-08-29) x86_64
+
+The programs included with the Debian GNU/Linux system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Debian GNU/Linux comes with ABSOLUTELY NO WARRANTY, to the extent
+permitted by applicable law.
+Last login: Thu Nov  5 13:55:10 2026 from 10.0.2.2
+usuario@PC08:~$ DOCJdocker ps
+CONTAINER ID   IMAGE          COMMAND                  CREATED      STATUS      PORTS                                                    NAMES
+c20ca26a5849   mysql:latest   "docker-entrypoint.s"   7 days ago   Up 7 days   0.0.0.0:3306->3306/tcp, [::]:3306->3306/tcp, 33060/tcp   mysql
+usuario@PC08:~$ myswql -h 127.0.0.1 -u root -p
+Enter password: 
+Welcome to the MariaDB monitor.  Commands end with ; or \g.
+Your MySQL connection id is 19
+Server version: 26.10.0 MySQL Community Server - GPL
+
+Copyright (c) 2000, 2018, Oracle, MariaDB Corporation Ab and others.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+MySQL [(none)]> docker execm -it mysql mysql -u root -p
+    -> ^C
+MySQL [(none)]> docker exec -it mysql mysql -u root -p;
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'docker exec -it mysql mysql -u root -p' at line 1
+MySQL [(none)]> docker exec -it mysql mysql -u root -p;swelect user , host from mysql .user
+    -> ^C
+MySQL [(none)]> select user, host from mysql.user;
++------------------+-----------+
+| user             | host      |
++------------------+-----------+
+| root             | %         |
+| usuario          | %         |
+| mysql.infoschema | localhost |
+| mysql.session    | localhost |
+| mysql.sys        | localhost |
+| root             | localhost |
++------------------+-----------+
+6 rows in set (0,001 sec)
+
+MySQL [(none)]> mysql
+    -> ^C
+MySQL [(none)]> enter mysql
+    -> enter mysql^C
+MySQL [(none)]> bye
+    -> ^C
+MySQL [(none)]> bye;
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'bye' at line 1
+MySQL [(none)]> bye;exit
+Bye
+usuario@PC08:~$ docker rrununhistory
+    1  ls
+    2  sudo su
+    3  docker run --name mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latest
+    4  docker ps
+    5  su -
+    6  docker run --name mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latest
+    7  exit
+    8  docker run --name mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latest
+    9  docker ps
+   10  docker exec -it mysql /bin/bash
+   11  docker ps
+   12  docker ps -a
+   13  su -
+   14  docker ps
+   15  mysql -h 127.0.0.1 -u root -p
+   16  history
+usuario@PC08:~$ usuario@PC08:~$ history
+    1  ls
+    2  sudo su
+    3  docker run --name mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latest
+    4  docker ps
+    5  su -
+    6  docker run --name mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latest
+    7  exit
+    8  docker run --name mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latest
+    9  docker ps
+   10  docker exec -it mysql /bin/bash
+   11  docker ps
+   12  docker ps -a
+   13  su -
+   14  docker ps
+   15  mysql -h 127.0.0.1 -u root -p
+   16  history
+usuario@PC08:~$ ^C
+usuario@PC08:~$  docker run --name mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latest
+ docker run --name mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latest
+-container27
+2f72ff00445afe2db7fdaf7792de555ec83ead53bf2911b8ff01082a3eb8378f
+usuario@PC08:~$ mysql -h 127.0.0.1 -p 3307 -u root -p
+Enter password: 
+ERROR 1045 (28000): Access denied for user 'root'@'172.17.0.1' (using password: YES)
+usuario@PC08:~$ mysql -h 127.0.0.1 -p 3307 -u root -p
+Enter password: 
+ERROR 1049 (42000): Unknown database '3307'
+usuario@PC08:~$ 1mysql -h 127.0.0.1 -p 3307 -u root -p
+Enter password: 
+ERROR 1049 (42000): Unknown database '3307'
+usuario@PC08:~$ mysql -h 127.0.0.1 -p 3307 -u root -pP
+Enter password: 
+Welcome to the MariaDB monitor.  Commands end with ; or \g.
+Your MySQL connection id is 9
+Server version: 26.10.0 MySQL Community Server - GPL
+
+Copyright (c) 2000, 2018, Oracle, MariaDB Corporation Ab and others.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+MySQL [(none)]> bye;enter mysqlmysqlselect user, host from mysql.user;docker exec -it mysql mysql -u root -p;;select user, host from mysql.user;mysqlenter mysqlbye;exit
+Bye
+usuario@PC08:~$ mysql -h 127.0.0.1 -P 3307 -u root -ppPphistorymysql -h 127.0.0.1 -u root -pdocker psmysql -h 127.0.0.1 -u root -pdocker pssu -docker ps -aexec -it mysql /bin/bashpsrun --name mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latestexitdocker run --name mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latestpsexec -it mysql /bin/bashps -asu -docker psmysql -h 127.0.0.1 -u root -phistorymysql -h 127.0.0.1 -p 3307 -u root -pPmysql -h 127.0.0.1 -P 3307 -u root -ppPmysql -h 127.0.0.1 -P 3307 -u root -pphistorymysql -h 127.0.0.1 -u root -pdocker pssu -docker ps -aexec -it mysql /bin/bashpsrun --name mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latest

@@ -1,0 +1,147 @@
+=~=~=~=~=~=~=~=~=~=~=~= PuTTY log 2026.11.23 09:40:02 =~=~=~=~=~=~=~=~=~=~=~=
+login as: usuario
+usuario@127.0.0.2's password: 
+Linux PC08 6.12.107+deb13-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.12.107-1 (2026-08-29) x86_64
+
+The programs included with the Debian GNU/Linux system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Debian GNU/Linux comes with ABSOLUTELY NO WARRANTY, to the extent
+permitted by applicable law.
+Last login: Mon Nov 16 11:14:55 2026 from 10.0.2.2
+usuario@PC08:~$ usuario@PC08:~$ docker volume rm mysql_dara lsrm mysql_dara mysql -h 127.0.0.1 -u root -p
+Enter password: 
+Welcome to the MariaDB monitor.  Commands end with ; or \g.
+Your MySQL connection id is 11
+Server version: 26.10.0 MySQL Community Server - GPL
+
+Copyright (c) 2000, 2018, Oracle, MariaDB Corporation Ab and others.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+MySQL [(none)]> show databases;
++--------------------+
+| Database           |
++--------------------+
+| information_schema |
+| mysql              |
+| performance_schema |
+| prueba             |
+| sys                |
++--------------------+
+5 rows in set (0,001 sec)
+
+MySQL [(none)]> CREATE DATABASE hola VChhaHARACTER SET utf8_generak  uC o l l    O L L A T E  utf8_generakl_ci;
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'COLLATE utf8_general_ci' at line 1
+MySQL [(none)]> CREATE DATABASE hola CHARACTER SET COLLATE utf8_general_ci;E       u utf8_general_cuuCuOuLuLuAuTuEu uRu   Su t f 8 
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'utf8 SET COLLATE utf8_general_ci' at line 1
+MySQL [(none)]> nombre_base_datos CHARACTER SET utf8 COLLATE utf8_general_ci;
+[1]+  Detenido                mysql -h 127.0.0.1 -u root -p
+usuario@PC08:~$ mysql -h 127.0.0.1 -u root -p
+Enter password: 
+Welcome to the MariaDB monitor.  Commands end with ; or \g.
+Your MySQL connection id is 12
+Server version: 26.10.0 MySQL Community Server - GPL
+
+Copyright (c) 2000, 2018, Oracle, MariaDB Corporation Ab and others.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+MySQL [(none)]> CREATE DATABASE nombre_base_datos CHARACTER SET utf8 COLLATE utf8_general_ci; 
+Query OK, 1 row affected, 2 warnings (0,005 sec)
+
+MySQL [(none)]> CREATE DATABASE nombre_base_datos CHARACTER SET utf8 COLLATE utf8_general_ci; 
+CREATE DATABASE nombre_base_datos CHARACTER SET utf8 COLLATE utf8_general_ci;  
+                h o l a 
+Query OK, 1 row affected, 2 warnings (0,005 sec)
+
+MySQL [(none)]> CREATE DATABASE hola CHARACTER SET utf8 COLLATE utf8_general_ci;CREATE DATABASE hola CHARACTER SET utf8 COLLATE utf8_general_ci;nombre_base_datos
+hola
+database drop database noimbre_base_datos
+    -> ^C
+MySQL [(none)]> database drop database nombre_base_datos;
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'database drop database nombre_base_datos' at line 1
+MySQL [(none)]> database drop database nombre_base_datos;ddddddddr
+Query OK, 0 rows affected (0,012 sec)
+
+MySQL [(none)]> show sdatabases;
++--------------------+
+| Database           |
++--------------------+
+| hola               |
+| information_schema |
+| mysql              |
+| performance_schema |
+| prueba             |
+| sys                |
++--------------------+
+6 rows in set (0,001 sec)
+
+MySQL [(none)]> use hola
+Database changed
+MySQL [hola]> show tables;
+Empty set (0,001 sec)
+
+MySQL [hola]> SELECT @@character_set_database, @@collation_database;
++--------------------------+----------------------+
+| @@character_set_database | @@collation_database |
++--------------------------+----------------------+
+| utf8mb3                  | utf8mb3_general_ci   |
++--------------------------+----------------------+
+1 row in set (0,000 sec)
+
+MySQL [hola]> 
+[2]+  Detenido                mysql -h 127.0.0.1 -u root -p
+usuario@PC08:~$ mysql -h 127.0.0.1 -u root -p
+Enter password: 
+Welcome to the MariaDB monitor.  Commands end with ; or \g.
+Your MySQL connection id is 13
+Server version: 26.10.0 MySQL Community Server - GPL
+
+Copyright (c) 2000, 2018, Oracle, MariaDB Corporation Ab and others.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+MySQL [(none)]> use prueba
+Database changed
+MySQL [prueba]> use pruebause pruebashow databases;grant all privileges on prueba.* to 'usuario'@'%';''show databases;use pruebaSELECT @@character_set_database, @@collation_database;
++--------------------------+----------------------+
+| @@character_set_database | @@collation_database |
++--------------------------+----------------------+
+| utf8mb4                  | utf8mb4_0900_ai_ci   |
++--------------------------+----------------------+
+1 row in set (0,000 sec)
+
+MySQL [prueba]> shpow caractersetSELECT @@character_set_database, @@collation_database;use hola
+Database changed
+MySQL [hola]> show tzables;
+Empty set (0,001 sec)
+
+MySQL [hola]> creacCREATE TABLE  t +CREATE TABLE t (c CHAR(3) CHARACTER SET latin1);
+Query OK, 0 rows affected (0,013 sec)
+
+MySQL [hola]> show tables;
++----------------+
+| Tables_in_hola |
++----------------+
+| t              |
++----------------+
+1 row in set (0,002 sec)
+
+MySQL [hola]> INSERT INTO t (c) VALUES('AAA'),('bbb'),('aaa'),('BBB');
+Query OK, 4 rows affected (0,008 sec)
+Records: 4  Duplicates: 0  Warnings: 0
+
+MySQL [hola]>  SELECT c FROM t;
++------+
+| c    |
++------+
+| AAA  |
+| bbb  |
+| aaa  |
+| BBB  |
++------+
+4 rows in set (0,001 sec)
+
+MySQL [hola]> 

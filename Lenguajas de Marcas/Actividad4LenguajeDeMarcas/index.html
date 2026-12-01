@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Página principal del proyecto de Lenguaje de Marcas: actividades de HTML y CSS.">
+  <title>Lenguaje de Marcas | 1.º DAM</title>
+  <link rel="stylesheet" href="principal.css">
+</head>
+<body>
+  <header class="site-header">
+    <p class="eyebrow">PROYECTO DE AULA · 1.º DAM</p>
+    <h1>Lenguaje de Marcas</h1>
+    <p>Recopilación de actividades de HTML y CSS</p>
+  </header>
+
+  <div class="page-layout">
+    <aside class="sidebar" aria-label="Menú lateral">
+      <section class="student-card">
+        <span class="avatar" aria-hidden="true">1D</span>
+        <div><h2>Alumno/a</h2><p>Información del proyecto</p></div>
+      </section>
+
+      <nav aria-label="Mis actividades">
+        <h2>Mis actividades</h2>
+        <ul>
+          <li><a href="actividad1.html"><span>01</span> Modelo de Cajas</a></li>
+          <li><a href="actividad2.html"><span>02</span> Flexbox</a></li>
+          <li><a href="actividad3.html"><span>03</span> CSS Grid</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="content">
+      <section class="welcome">
+        <p class="eyebrow">BIENVENIDO/A</p>
+        <h2>Actividades realizadas</h2>
+        <p>Desde este panel puedes acceder a cada una de las prácticas desarrolladas durante el módulo. Selecciona una actividad para abrir su página.</p>
+      </section>
+
+      <section class="activity-list" aria-label="Listado de actividades">
+        <article class="activity-card">
+          <div class="activity-number">01</div>
+          <div><p class="card-label">HTML · CSS</p><h3>Modelo de Cajas</h3><p>Ficha técnica de una tarjeta gráfica NVIDIA GeForce RTX 3060. Incluye tabla, listas y estilos de caja.</p><a href="actividad1.html">Abrir actividad <span aria-hidden="true">→</span></a></div>
+        </article>
+        <article class="activity-card">
+          <div class="activity-number">02</div>
+          <div><p class="card-label">FLEXBOX</p><h3>Flexbox</h3><p>Catálogo HardwareHub con tarjetas de componentes, distribución flexible y comparador.</p><a href="actividad2.html">Abrir actividad <span aria-hidden="true">→</span></a></div>
+        </article>
+        <article class="activity-card">
+          <div class="activity-number">03</div>
+          <div><p class="card-label">CSS GRID</p><h3>CSS Grid</h3><p>Tienda TechHardware con catálogo de procesador, tarjeta gráfica y memoria RAM organizado mediante cuadrícula.</p><a href="actividad3.html">Abrir actividad <span aria-hidden="true">→</span></a></div>
+        </article>
+      </section>
+
+      <section class="style-note">
+        <h2>¿Cómo se gestionan los estilos?</h2>
+        <p>Este proyecto utiliza <strong>hojas de estilo externas</strong> (archivos CSS). Es la opción más adecuada porque separa la estructura HTML de la presentación, permite reutilizar reglas, facilita el mantenimiento y mantiene el mismo diseño en varias páginas sin duplicar código.</p>
+        <p>La página principal enlaza con <code>principal.css</code> y cada actividad conserva su propia hoja de estilos (<code>actividad1.css</code>, <code>actividad2.css</code> y <code>actividad3.css</code>). Así se evita que los estilos específicos de una práctica alteren el aspecto de las demás.</p>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer"><p>Lenguaje de Marcas · 1.º DAM</p><small>Proyecto educativo · HTML5 y CSS3</small></footer>
+</body>
+</html>

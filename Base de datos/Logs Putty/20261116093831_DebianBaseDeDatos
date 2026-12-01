@@ -1,0 +1,294 @@
+=~=~=~=~=~=~=~=~=~=~=~= PuTTY log 2026.11.16 09:38:31 =~=~=~=~=~=~=~=~=~=~=~=
+login as: usuario
+usuario@127.0.0.2's password: 
+Linux PC08 6.12.107+deb13-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.12.107-1 (2026-08-29) x86_64
+
+The programs included with the Debian GNU/Linux system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Debian GNU/Linux comes with ABSOLUTELY NO WARRANTY, to the extent
+permitted by applicable law.
+Last login: Thu Nov 12 12:16:23 2026 from 10.0.2.2
+usuario@PC08:~$ docker `sps
+CONTAINER ID   IMAGE          COMMAND                  CREATED          STATUS          PORTS                                                    NAMES
+2f72ff00445a   mysql:latest   "docker-entrypoint.s"   11 minutes ago   Up 11 minutes   33060/tcp, 0.0.0.0:3307->3306/tcp, [::]:3307->3306/tcp   mysql-container2
+c20ca26a5849   mysql:latest   "docker-entrypoint.s"   7 days ago       Up 7 days       0.0.0.0:3306->3306/tcp, [::]:3306->3306/tcp, 33060/tcp   mysql
+usuario@PC08:~$ docker psls
+usuario@PC08:~$ docker volumnee --help
+Usage:  docker volume COMMAND
+
+Manage volumes
+
+Commands:
+  create      Create a volume
+  inspect     Display detailed information on one or more volumes
+  ls          List volumes
+  prune       Remove unused local volumes
+  rm          Remove one or more volumes
+
+Run 'docker volume COMMAND --help' for more information on a command.
+usuario@PC08:~$ docker volume --helpcreate
+20dcbde64f62b66d6bbb768f8b1eeb6b075fcc58b07311a5c2863e5a47d1bd9d
+usuario@PC08:~$ docker volume create ls
+DRIVER    VOLUME NAME
+local     0d4f353067847675d2654f18bb38908788d28ea0dad5895dc6d04222bb636fc6
+local     20dcbde64f62b66d6bbb768f8b1eeb6b075fcc58b07311a5c2863e5a47d1bd9d
+local     931938ca2aee3a1132bb58aee42d01bcd203be8a28d38913a718588e79133b35
+local     12903003ea68cdb6439e0bedb57bca6703ab3029d98dd19c22edd57fa04c47d3
+usuario@PC08:~$ ^C
+usuario@PC08:~$ docker volume lscreatelsrm 20dcbde64f62b66d6bbb768f8b1eeb6b075fcc58b07311a5c2863e5a47d1bd9d
+20dcbde64f62b66d6bbb768f8b1eeb6b075fcc58b07311a5c2863e5a47d1bd9d
+
+20dcbde64f62b66d6bbb768f8b1eeb6b075fcc58b07311a5c2863e5a47d1bd9d
+usuario@PC08:~$ docker volume rm 20dcbde64f62b66d6bbb768f8b1eeb6b075fcc58b07311a5c2863e5a47d1bd9dls
+create mydsql_data
+mysql_data
+usuario@PC08:~$ docker volume create mysql_datarm 20dcbde64f62b66d6bbb768f8b1eeb6b075fcc58b07311a5c2863e5a47d1bd9dls
+create--helplsdocker psmysql -h 127.0.0.1 -P 3307 -u root -pphistorymysql -h 127.0.0.1 -u root -pdocker pssu -docker ps -aexec -it mysql /bin/bashpsrun --name mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latestexit
+docker run --name mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latestps
+exec -it mysql /bin/bashpsexec -it mysql /bin/bashpsrun --name mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latestps
+exec -it mysql /bin/bashps -asu -docker psmysql -h 127.0.0.1 -u root -phistorymysql -h 127.0.0.1 -p 3307 -u root -pPpPdocker pslsdocker volume --helpcreatelsrm 20dcbde64f62b66d6bbb768f8b1eeb6b075fcc58b07311a5c2863e5a47d1bd9dcreate mysql_data
+docker ps -a
+CONTAINER ID   IMAGE          COMMAND                  CREATED       STATUS       PORTS                                                    NAMES
+2f72ff00445a   mysql:latest   "docker-entrypoint.s"   3 days ago    Up 3 days    33060/tcp, 0.0.0.0:3307->3306/tcp, [::]:3307->3306/tcp   mysql-container2
+c20ca26a5849   mysql:latest   "docker-entrypoint.s"   10 days ago   Up 10 days   0.0.0.0:3306->3306/tcp, [::]:3306->3306/tcp, 33060/tcp   mysql
+usuario@PC08:~$ usuario@PC08:~$ docker ps -a
+CONTAINER ID   IMAGE          COMMAND                  CREATED       STATUS       PORTS                                                    NAMES
+2f72ff00445a   mysql:latest   "docker-entrypoint.s"   3 days ago    Up 3 days    33060/tcp, 0.0.0.0:3307->3306/tcp, [::]:3307->3306/tcp   mysql-container2
+c20ca26a5849   mysql:latest   "docker-entrypoint.s"   10 days ago   Up 10 days   0.0.0.0:3306->3306/tcp, [::]:3306->3306/tcp, 33060/tcp   mysql
+usuario@PC08:~$ docker rm mysql
+Error response from daemon: cannot remove container "mysql": container is running: stop the container before removing or force remove
+usuario@PC08:~$ ddocker rm mysql mysql- mysql- mysqlf mysqlo mysqlr mysqlv mysqle mysql mysql mysqlc mysqle mysql
+mysql
+usuario@PC08:~$ docker rm mysqlr ps-a
+docker: unknown command: docker ps-a
+
+Run 'docker --help' for more information
+usuario@PC08:~$ docker ps-a -a
+CONTAINER ID   IMAGE          COMMAND                  CREATED      STATUS      PORTS                                                    NAMES
+2f72ff00445a   mysql:latest   "docker-entrypoint.s"   3 days ago   Up 3 days   33060/tcp, 0.0.0.0:3307->3306/tcp, [::]:3307->3306/tcp   mysql-container2
+usuario@PC08:~$ docker ps -a-arm --force mysql-container2
+mysql-container2
+usuario@PC08:~$ docker rm --force mysql-container2ps -a
+CONTAINER ID   IMAGE     COMMAND   CREATED   STATUS    PORTS     NAMES
+usuario@PC08:~$ usuario@PC08:~$ coker docker volume create mysql_data
+mysql_data
+usuario@PC08:~$ docker volume psls
+DRIVER    VOLUME NAME
+local     0d4f353067847675d2654f18bb38908788d28ea0dad5895dc6d04222bb636fc6
+local     931938ca2aee3a1132bb58aee42d01bcd203be8a28d38913a718588e79133b35
+local     12903003ea68cdb6439e0bedb57bca6703ab3029d98dd19c22edd57fa04c47d3
+local     mysql_data
+usuario@PC08:~$ docker volume prune
+WARNING! This will remove anonymous local volumes not used by at least one container.
+Are you sure you want to continue? [y/N] y
+Deleted Volumes:
+0d4f353067847675d2654f18bb38908788d28ea0dad5895dc6d04222bb636fc6
+931938ca2aee3a1132bb58aee42d01bcd203be8a28d38913a718588e79133b35
+12903003ea68cdb6439e0bedb57bca6703ab3029d98dd19c22edd57fa04c47d3
+
+Total reclaimed space: 651.9MB
+usuario@PC08:~$ docker volume prunels
+DRIVER    VOLUME NAME
+local     mysql_data
+usuario@PC08:~$ docker docker volume lsprunelscreate mysql_dataps -arm --force mysql-container2ps -a-arm --force mysqlmysqlps -avolume create mysql_datarm 20dcbde64f62b66d6bbb768f8b1eeb6b075fcc58b07311a5c2863e5a47d1bd9dls
+create--helplsdocker psmysql -h 127.0.0.1 -P 3307 -u root -pphistorymysql -h 127.0.0.1 -u root -pdocker pssu -docker ps -aexec -it mysql /bin/bashpsrun --name mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latestexit
+docker run --name mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latestsu -
+docker run --name mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latest
+f35603cedbbeb76a69b6d9757ce5e6aaa0507ea66c71a050e32b16d0306b0ed3
+usuario@PC08:~$ docker run --name mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latestvolume ls
+prunelsprunelsrun --name mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latest
+rm cols`p^[[2~ pas -a
+CONTAINER ID   IMAGE          COMMAND                  CREATED          STATUS          PORTS                                                    NAMES
+f35603cedbbe   mysql:latest   "docker-entrypoint.s"   46 seconds ago   Up 45 seconds   0.0.0.0:3306->3306/tcp, [::]:3306->3306/tcp, 33060/tcp   mysql
+usuario@PC08:~$ docker ps -arun --name mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latestvolume ls
+prunelscreate mysql_dataps -arm --force mysql-container2ps -arm --force mysql-container2ps -a-arm --force mysqlmysql--force mysql
+mysql
+usuario@PC08:~$ docker rm --force mysqlps -arun --name mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latest- -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root usuario@PC08:~$  -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root usuario@PC08:~$  -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root usuario@PC08:~$ - -p 3306:3306 -e MYSQL_ROOT_PASSWORD=rootusuario@PC08:~$ v -p 3306:3306 -e MYSQL_ROOT_PASSWORD=roousuario@PC08:~$  -p 3306:3306 -e MYSQL_ROOT_PASSWORD=rousuario@PC08:~$ m -p 3306:3306 -e MYSQL_ROOT_PASSWORD=rusuario@PC08:~$ y -p 3306:3306 -e MYSQL_ROOT_PASSWORD=usuario@PC08:~$ s -p 3306:3306 -e MYSQL_ROOT_PASSWORDusuario@PC08:~$ q -p 3306:3306 -e MYSQL_ROOT_PASSWORusuario@PC08:~$ l -p 3306:3306 -e MYSQL_ROOT_PASSWOusuario@PC08:~$ _ -p 3306:3306 -e MYSQL_ROOT_PASSWusuario@PC08:~$ s -p 3306:3306 -e MYSQL_ROOT_PASSusuario@PC08:~$ a -p 3306:3306 -e MYSQL_ROOT_PASusuario@PC08:~$  -p 3306:3306 -e MYSQL_ROOT_PASusuario@PC08:~$  -p 3306:3306 -e MYSQL_ROOT_PASSusuario@PC08:~$ d -p 3306:3306 -e MYSQL_ROOT_PASSusuario@PC08:~$ a -p 3306:3306 -e MYSQL_ROOT_PASusuario@PC08:~$ r -p 3306:3306 -e MYSQL_ROOT_PAusuario@PC08:~$ a -p 3306:3306 -e MYSQL_ROOT_Pusuario@PC08:~$ : -p 3306:3306 -e MYSQL_ROOT_usuario@PC08:~$ / -p 3306:3306 -e MYSQL_ROOTusuario@PC08:~$ v -p 3306:3306 -e MYSQL_ROOusuario@PC08:~$ v -p 3306:3306 -e MYSQL_ROusuario@PC08:~$  -p 3306:3306 -e MYSQL_ROusuario@PC08:~$ a -p 3306:3306 -e MYSQL_ROusuario@PC08:~$ r -p 3306:3306 -e MYSQL_Rusuario@PC08:~$ / -p 3306:3306 -e MYSQL_usuario@PC08:~$ l -p 3306:3306 -e MYSQLusuario@PC08:~$ i -p 3306:3306 -e MYSQusuario@PC08:~$ b -p 3306:3306 -e MYSusuario@PC08:~$ / -p 3306:3306 -e MYusuario@PC08:~$ m -p 3306:3306 -e Musuario@PC08:~$ y -p 3306:3306 -e usuario@PC08:~$ s -p 3306:3306 -eusuario@PC08:~$ q -p 3306:3306 -usuario@PC08:~$ l -p 3306:3306 usuario@PC08:~$ 
+
+9e21572673e40f21c47a1f7ec5f15a074a54647113c2d58a3f13c5bbed3d6ac9
+usuario@PC08:~$ docker run --name mysql -v mysql_dara:/var/lib/mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latestm --force mysql
+ps -arm --force mysql
+mysql
+usuario@PC08:~$ docker rm --force mysqlun --name mysql -v mysql_dara:/var/lib/mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latestm --force mysql
+un --name mysql -v mysql_dara:/var/lib/mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latesta:/var/lib/mysql -p 3306:3306 usuario@PC08:~$ ta:/var/lib/mysql -p 3306:3306 usuario@PC08:~$ 
+
+3caaf01684729640a28ce4c6b21276819dc3164086026e7191fb9579cd7d2ebb
+usuario@PC08:~$ docker ps
+CONTAINER ID   IMAGE          COMMAND                  CREATED          STATUS          PORTS                                                    NAMES
+3caaf0168472   mysql:latest   "docker-entrypoint.s"   11 seconds ago   Up 11 seconds   0.0.0.0:3306->3306/tcp, [::]:3306->3306/tcp, 33060/tcp   mysql
+usuario@PC08:~$ docker psrun --name mysql -v mysql_data:/var/lib/mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latestm --force mysql
+un --name mysql -v mysql_dara:/var/lib/mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latestm --force mysql
+ps -arun --name mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latestvolume ls
+prunelscreate mysql_dataps -arm --force mysql-container2ps -a-arm --force mysqlmysqlps -avolume create mysql_datarm 20dcbde64f62b66d6bbb768f8b1eeb6b075fcc58b07311a5c2863e5a47d1bd9dls
+create--helplsdocker psmysql -h 127.0.0.1 -P 3307 -u root -pphistorymysql -h 127.0.0.1 -p 3307 -u root -pPdocker pslsdocker volume --helpcreatelsrm 20dcbde64f62b66d6bbb768f8b1eeb6b075fcc58b07311a5c2863e5a47d1bd9dcreate mysql_data
+ps -arm mysql--force mysqlps-a -arm --force mysql-container2ps -avolume create mysql_datalsprunelsrun --name mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latestps -a
+rm --force mysqlun --name mysql -v mysql_dara:/var/lib/mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latestm --force mysql
+un --name mysql -v mysql_data:/var/lib/mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latestps
+mysql -h 127.0.0.1 -u root -p
+Enter password: 
+Welcome to the MariaDB monitor.  Commands end with ; or \g.
+Your MySQL connection id is 9
+Server version: 26.10.0 MySQL Community Server - GPL
+
+Copyright (c) 2000, 2018, Oracle, MariaDB Corporation Ab and others.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+MySQL [(none)]> showda databaesses;ç
++--------------------+
+| Database           |
++--------------------+
+| information_schema |
+| mysql              |
+| performance_schema |
+| sys                |
++--------------------+
+4 rows in set (0,004 sec)
+
+MySQL [(none)]> show databases;create database prueba
+    -> ^C
+MySQL [(none)]> create database prueba;
+Query OK, 1 row affected (0,005 sec)
+
+MySQL [(none)]> ecxit
+Bye
+usuario@PC08:~$ mysql -h 127.0.0.1 -u root -pdocker psrun --name mysql -v mysql_data:/var/lib/mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latestm --force mysql
+un --name mysql -v mysql_dara:/var/lib/mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latest
+7usuario@PC08:~$ m --force mysql
+un --name mysql -v mysql_dara:/var/lib/mysql -p 3306:3307 -e MYSQL_ROOT_PASSWORD=root -d mysql:latest- -v mysql_dara:/var/lib/mysql -p 3306:3307usuario@PC08:~$ c -v mysql_dara:/var/lib/mysql -p 3306:330usuario@PC08:~$ o -v mysql_dara:/var/lib/mysql -p 3306:33usuario@PC08:~$ n -v mysql_dara:/var/lib/mysql -p 3306:3usuario@PC08:~$ t -v mysql_dara:/var/lib/mysql -p 3306:usuario@PC08:~$ a -v mysql_dara:/var/lib/mysql -p 3306usuario@PC08:~$ i -v mysql_dara:/var/lib/mysql -p 330usuario@PC08:~$ n -v mysql_dara:/var/lib/mysql -p 33usuario@PC08:~$ e -v mysql_dara:/var/lib/mysql -p 3usuario@PC08:~$ r -v mysql_dara:/var/lib/mysql -p usuario@PC08:~$ 2 -v mysql_dara:/var/lib/mysql -pusuario@PC08:~$ 
+76
+d5dcf33b9eb8c7275368f4aae9fa917ec88003bc28508a9d9c0b28ac1272e4a0
+usuario@PC08:~$ docker ps
+CONTAINER ID   IMAGE          COMMAND                  CREATED          STATUS          PORTS                                                    NAMES
+d5dcf33b9eb8   mysql:latest   "docker-entrypoint.s"   10 seconds ago   Up 9 seconds    33060/tcp, 0.0.0.0:3307->3306/tcp, [::]:3307->3306/tcp   mysql-container2
+3caaf0168472   mysql:latest   "docker-entrypoint.s"   19 minutes ago   Up 19 minutes   0.0.0.0:3306->3306/tcp, [::]:3306->3306/tcp, 33060/tcp   mysql
+usuario@PC08:~$ usuario@PC08:~$ docker ps
+CONTAINER ID   IMAGE          COMMAND                  CREATED          STATUS          PORTS                                                    NAMES
+d5dcf33b9eb8   mysql:latest   "docker-entrypoint.s"   20 seconds ago   Up 19 seconds   33060/tcp, 0.0.0.0:3307->3306/tcp, [::]:3307->3306/tcp   mysql-container2
+3caaf0168472   mysql:latest   "docker-entrypoint.s"   19 minutes ago   Up 19 minutes   0.0.0.0:3306->3306/tcp, [::]:3306->3306/tcp, 33060/tcp   mysql
+usuario@PC08:~$ docker -ps -a
+CONTAINER ID   IMAGE          COMMAND                  CREATED          STATUS          PORTS                                                    NAMES
+d5dcf33b9eb8   mysql:latest   "docker-entrypoint.s"   27 seconds ago   Up 26 seconds   33060/tcp, 0.0.0.0:3307->3306/tcp, [::]:3307->3306/tcp   mysql-container2
+3caaf0168472   mysql:latest   "docker-entrypoint.s"   19 minutes ago   Up 19 minutes   0.0.0.0:3306->3306/tcp, [::]:3306->3306/tcp, 33060/tcp   mysql
+usuario@PC08:~$ docker ps
+CONTAINER ID   IMAGE          COMMAND                  CREATED              STATUS              PORTS                                                    NAMES
+d5dcf33b9eb8   mysql:latest   "docker-entrypoint.s"   About a minute ago   Up About a minute   33060/tcp, 0.0.0.0:3307->3306/tcp, [::]:3307->3306/tcp   mysql-container2
+3caaf0168472   mysql:latest   "docker-entrypoint.s"   20 minutes ago       Up 20 minutes       0.0.0.0:3306->3306/tcp, [::]:3306->3306/tcp, 33060/tcp   mysql
+usuario@PC08:~$ docker ps -arun --name mysql-container2 -v mysql_dara:/var/lib/mysql -p 3307:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latestps -adocker ps -arun --name mysql-container2 -v mysql_dara:/var/lib/mysql -p 3307:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latestmysql -h 127.0.0.1 -u root -pdocker run --name mysql-container2 -v mysql_dara:/var/lib/mysql -p 3307:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latestps -adocker ps -arun --name mysql-container2 -v mysql_dara:/var/lib/mysql -p 3307:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latestmysql -h 127.0.0.1 -u root -pdocker psrun --name mysql -v mysql_data:/var/lib/mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latestm --force mysql-container2
+mysql-container2
+usuario@PC08:~$ docker rm --force mysql-container2ps -arun --name mysql-container2 -v mysql_dara:/var/lib/mysql -p 3307:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latestt
+ad3ad8f9a1da507a48708eaceef575842a754420762a30eb666c26de1a94dcfc
+usuario@PC08:~$ docker run --name mysql-container2 -v mysql_data:/var/lib/mysql -p 3307:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latestpas
+    PID TTY          TIME CMD
+  11880 pts/0    00:00:00 bash
+  13929 pts/0    00:00:00 ps
+usuario@PC08:~$ 
+usuario@PC08:~$ doceker ps -a
+CONTAINER ID   IMAGE          COMMAND                  CREATED          STATUS                      PORTS                                                    NAMES
+ad3ad8f9a1da   mysql:latest   "docker-entrypoint.s"   13 seconds ago   Exited (1) 11 seconds ago                                                            mysql-container2
+3caaf0168472   mysql:latest   "docker-entrypoint.s"   21 minutes ago   Up 21 minutes               0.0.0.0:3306->3306/tcp, [::]:3306->3306/tcp, 33060/tcp   mysql
+usuario@PC08:~$ docker stop mysql
+mysql
+usuario@PC08:~$ docker start mysql-container2
+mysql-container2
+usuario@PC08:~$ docker start mysql-container2op mysqlps -a
+CONTAINER ID   IMAGE          COMMAND                  CREATED              STATUS                      PORTS                                                    NAMES
+ad3ad8f9a1da   mysql:latest   "docker-entrypoint.s"   About a minute ago   Up 6 seconds                33060/tcp, 0.0.0.0:3307->3306/tcp, [::]:3307->3306/tcp   mysql-container2
+3caaf0168472   mysql:latest   "docker-entrypoint.s"   22 minutes ago       Exited (0) 20 seconds ago                                                            mysql
+usuario@PC08:~$ docker ps -astart mysql-container2op mysqlps -apsdocker run --name mysql-container2 -v mysql_data:/var/lib/mysql -p 3307:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latestm --force mysql-container2ps -arun --name mysql-container2 -v mysql_dara:/var/lib/mysql -p 3307:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latestmysql -h 127.0.0.1 -u root -pdocker run --name mysql-container2 -v mysql_dara:/var/lib/mysql -p 3307:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latestmysql -h 127.0.0.1 -u root -p -pP 3307
+Enter password: 
+Welcome to the MariaDB monitor.  Commands end with ; or \g.
+Your MySQL connection id is 9
+Server version: 26.10.0 MySQL Community Server - GPL
+
+Copyright (c) 2000, 2018, Oracle, MariaDB Corporation Ab and others.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+MySQL [(none)]> showdatabases
+    -> ^C
+MySQL [(none)]> showdatabases;
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'showdatabases' at line 1
+MySQL [(none)]> showdatabases; d
++--------------------+
+| Database           |
++--------------------+
+| information_schema |
+| mysql              |
+| performance_schema |
+| prueba             |
+| sys                |
++--------------------+
+5 rows in set (0,003 sec)
+
+MySQL [(none)]> create user 'usuario' identified by 'usuario';
+Query OK, 0 rows affected (0,011 sec)
+
+MySQL [(none)]> select user,host form rom mysql.usuaser;
++------------------+-----------+
+| user             | host      |
++------------------+-----------+
+| root             | %         |
+| usuario          | %         |
+| mysql.infoschema | localhost |
+| mysql.session    | localhost |
+| mysql.sys        | localhost |
+| root             | localhost |
++------------------+-----------+
+6 rows in set (0,001 sec)
+
+MySQL [(none)]> grand all privileges to 'usuario' from pruebprueba;
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'grand all privileges to 'usuario' from prueba' at line 1
+MySQL [(none)]> grand all privileges to 'usuario' from prueba;ilivilieges from select user,host from mysql.user;create user 'usuario' identified by 'usuario';show databases;dcreate database prueba;show databases;bye;enter mysqlmysqlselect user, host from mysql.user;docker exec -it mysql mysql -u root -p;;select user, host from mysql.user;mysqlenter mysqlbye;show databases;create database prueba;showdatabases; dcreate user 'usuario' identified by 'usuario';select user,host from mysql.user;grand all privileges to 'usuario' from prueba;grand all privileges to 'usuario' from prueba;'         f  f ff r o m  f' p u r e    r u e b a . * '     o n n 'prueba.*' from  prueba;;;;;;;;;;;;t;; ;t;o; ;';u;s;u;a;r;i;o;';";';;;@;';%;
+    '> ^C
+MySQL [(none)]> grand all privileges on 'prueba.*' to 'usuario'@'%; t 
+    '> ^C
+MySQL [(none)]> grant all privileges on 'prueba.*' to 'usuario'@'%;';
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ''prueba.*' to 'usuario'@'%'' at line 1
+MySQL [(none)]> grant all privileges on 'prueba.*' to 'usuario'@'%';' 'p
+Query OK, 0 rows affected (0,005 sec)
+
+MySQL [(none)]> exit
+Bye
+usuario@PC08:~$ docker stop mysql-container2 
+mysql-container2
+usuario@PC08:~$ docker stop mysql-container2 mysql -h 127.0.0.1 -P 3307 -u root -pdocker stop mysql-container2 art mysql
+mysql
+usuario@PC08:~$ docker start mysqlop mysql-container2 art mysqldocker start mysqlop mysql-container2 mysql -h 127.0.0.1 -P 3307 -u root -pdocker ps -amysql -h 127.0.0.1 -P 3307 -u root -p -pOPP 3306 -p -p -p -pu -ps -pu -pa -pr -pi -po -p
+Enter password: 
+Welcome to the MariaDB monitor.  Commands end with ; or \g.
+Your MySQL connection id is 9
+Server version: 26.10.0 MySQL Community Server - GPL
+
+Copyright (c) 2000, 2018, Oracle, MariaDB Corporation Ab and others.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+MySQL [(none)]> show fadatabases;
++--------------------+
+| Database           |
++--------------------+
+| information_schema |
+| performance_schema |
+| prueba             |
++--------------------+
+3 rows in set (0,004 sec)
+
+MySQL [(none)]> ecxit
+Bye
+usuario@PC08:~$ mysql -h 127.0.0.1 -P 3306  -u usuario -pdocker start mysqlop mysql-container2 mysql -h 127.0.0.1 -P 3307 -u root -pdocker ps -astart mysql-container2ps -amysql -h 127.0.0.1 -P 3307 -u root -pdocker stop mysql-container2 art mysqlmysql -h 127.0.0.1 -P 3306  -u usuario -pdocker start mysqlop mysql-container2 mysql -h 127.0.0.1 -P 3307 -u root -pdocker ps -astart mysql-container2op mysqlps -apsdocker run --name mysql-container2 -v mysql_data:/var/lib/mysql -p 3307:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latestm --force mysql-container2
+ps -arun --name mysql-container2 -v mysql_dara:/var/lib/mysql -p 3307:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latestmysql -h 127.0.0.1 -u root -p
+docker psrun --name mysql -v mysql_data:/var/lib/mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latestm --force mysql
+un --name mysql -v mysql_dara:/var/lib/mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latestm --force mysql
+ps -arun --name mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latestvolume ls
+prunelsprunelscreate mysql_datalsprunels
+DRIVER    VOLUME NAME
+local     c332338e56e0d08816377035f6fc14662c8813139d4e8505a740f0bed4546d46
+local     mysql_dara
+local     mysql_data
+usuario@PC08:~$ docker volume lsmysql -h 127.0.0.1 -P 3306  -u usuario -pdocker start mysqlop mysql-container2 mysql -h 127.0.0.1 -P 3307 -u root -pdocker ps -astart mysql-container2op mysqlps -apsdocker run --name mysql-container2 -v mysql_data:/var/lib/mysql -p 3307:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latestps
+docker ps -astop mysqlart mysql-container2ps -amysql -h 127.0.0.1 -P 3307 -u root -pdocker stop mysql-container2 art mysqlmysql -h 127.0.0.1 -P 3306  -u usuario -pdocker volume lsdocker volume rm mysql_dara 
+mysql_dara
+usuario@PC08:~$ 

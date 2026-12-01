@@ -1,0 +1,277 @@
+=~=~=~=~=~=~=~=~=~=~=~= PuTTY log 2026.11.26 10:35:25 =~=~=~=~=~=~=~=~=~=~=~=
+login as: usuario
+usuario@127.0.0.2's password: 
+Linux PC08 6.12.107+deb13-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.12.107-1 (2026-08-29) x86_64
+
+The programs included with the Debian GNU/Linux system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Debian GNU/Linux comes with ABSOLUTELY NO WARRANTY, to the extent
+permitted by applicable law.
+Last login: Thu Nov 19 13:57:04 2026 from 10.0.2.2
+usuario@PC08:~$ docker ps -a
+CONTAINER ID   IMAGE          COMMAND                  CREATED       STATUS                        PORTS                                                    NAMES
+ad3ad8f9a1da   mysql:latest   "docker-entrypoint.s"   10 days ago   Exited (0) 9 days ago                                                                  mysql-container2
+3caaf0168472   mysql:latest   "docker-entrypoint.s"   10 days ago   Exited (255) 23 seconds ago   0.0.0.0:3306->3306/tcp, [::]:3306->3306/tcp, 33060/tcp   mysql
+usuario@PC08:~$ usuario@PC08:~$ dockjer start contmysql1-
+mysql             mysql-container2  
+usuario@PC08:~$ docker start mysql-container2 
+mysql
+usuario@PC08:~$ docker start mysqlps -avolume rm mysql_dara lsmysql -h 127.0.0.1 -P 3306  -u usuario -pdocker start mysqlmysql -h 127.0.0.1 -P 3306  -u usuario -p
+Enter password: 
+Welcome to the MariaDB monitor.  Commands end with ; or \g.
+Your MySQL connection id is 9
+Server version: 26.10.0 MySQL Community Server - GPL
+
+Copyright (c) 2000, 2018, Oracle, MariaDB Corporation Ab and others.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+MySQL [(none)]> show databases;
++--------------------+
+| Database           |
++--------------------+
+| information_schema |
+| performance_schema |
+| prueba             |
++--------------------+
+3 rows in set (0,023 sec)
+
+MySQL [(none)]> creMySQL [(none)]> crCREATE DATABASE proveedores CHARSET utf8mb4
+    -> ^C
+MySQL [(none)]> CREATE DATABASE proveedores CHARSET utf8mb4;
+ERROR 1044 (42000): Access denied for user 'usuario'@'%' to database 'proveedores'
+MySQL [(none)]> drDROP dDATABASES IF EXIST proveedores
+    -> ^C
+MySQL [(none)]> DROP DATABASE IF EXIST proveedores;
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'EXIST proveedores' at line 1
+MySQL [(none)]> DROP DATABASE IF EXIST proveedores;S 
+ERROR 1044 (42000): Access denied for user 'usuario'@'%' to database 'proveedores'
+MySQL [(none)]> DROP DATABASE IF EXISTS proveedores; CREATE DATABASE proveedores CHARSET utf8mb4;show databases;grant all privileges on prueba.* to 'usuario'@'%';show databases;CREATE DATABASE proveedores CHARSET utf8mb4;DROP DATABASE IF EXIST proveedores;S EXIexit
+Bye
+usuario@PC08:~$ mysql -h 127.0.0.1 -P 3306  -u usuario -pdocker start mysqlmysql -h 127.0.0.1 -P 3306  -u usuario -p -p -p -p -p -p -p -pr -pp -pp -pt -p -p -p -po -po -pt -p
+Enter password: 
+Welcome to the MariaDB monitor.  Commands end with ; or \g.
+Your MySQL connection id is 10
+Server version: 26.10.0 MySQL Community Server - GPL
+
+Copyright (c) 2000, 2018, Oracle, MariaDB Corporation Ab and others.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+MySQL [(none)]> DROP DATABASE IF EXISTS proveedores; S 
+Query OK, 0 rows affected, 1 warning (0,007 sec)
+
+MySQL [(none)]> DROP DATABASE IF EXISTS proveedores; CREATE DATABASE proveedores CHARSET utf8mb4;
+Query OK, 1 row affected (0,014 sec)
+
+MySQL [(none)]> show databases;
++--------------------+
+| Database           |
++--------------------+
+| hola               |
+| information_schema |
+| mysql              |
+| performance_schema |
+| proveedores        |
+| prueba             |
+| sys                |
++--------------------+
+7 rows in set (0,002 sec)
+
+MySQL [(none)]> use proveedores
+Database changed
+MySQL [proveedores]> CREATE TAVBLE categoria¡create table categoria( (CREATE TABLE categoria (
+    ->   id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    ->   nombre VARCHAR(100) NOT NULL
+    -> );
+Query OK, 0 rows affected (0,032 sec)
+
+MySQL [proveedores]> CREATE TABLE pieza (
+    ->   id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    ->   nombre VARCHAR(100) NOT NULL,
+    ->   color VARCHAR(50) NOT NULL,
+    ->   precio DECIMAL(7,2) NOT NULL CHECK (precio > 0),  
+    ->   id_categoria INT UNSIGNED NOT NULL,
+    ->   FOREIGN KEY (id_categoria) REFERENCES categoria(id)
+    -> );
+Query OK, 0 rows affected (0,040 sec)
+
+MySQL [proveedores]> sgiwshow tables;
++-----------------------+
+| Tables_in_proveedores |
++-----------------------+
+| categoria             |
+| pieza                 |
++-----------------------+
+2 rows in set (0,002 sec)
+
+MySQL [proveedores]> ^DBye
+usuario@PC08:~$ mysql -h 127.0.0.1 -P 3306  -u root -p
+Enter password: 
+Welcome to the MariaDB monitor.  Commands end with ; or \g.
+Your MySQL connection id is 11
+Server version: 26.10.0 MySQL Community Server - GPL
+
+Copyright (c) 2000, 2018, Oracle, MariaDB Corporation Ab and others.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+MySQL [(none)]> show tables;CREATE TABLE pieza (   id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,   nombre V ARCHAR(100) NOT NULL,   color VARCHAR(50) NOT NULL,   precio DECIMAL(7,2) NOT NULL CHECK (pre cio > 0),     id_categoria INT UNSIGNED NOT NULL,   FOREIGN KEY (id_categoria) REFERENCES cat egoria(id) );show tables;
+
+
+
+ERROR 1046 (3D000): No database selected
+MySQL [(none)]> show tables;CREATE TABLE pieza (   id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,   nombre V ARCHAR(100) NOT NULL,   color VARCHAR(50) NOT NULL,   precio DECIMAL(7,2) NOT NULL CHECK (pre cio > 0),     id_categoria INT UNSIGNED NOT NULL,   FOREIGN KEY (id_categoria) REFERENCES cat egoria(id) ););
+
+
+CREATE TABLE pieza (   id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,   nombre V ARCHAR(100) NOT NULL,   color VARCHAR(50) NOT NULL,   precio DECIMAL(7,2) NOT NULL CHECK (pre cio > 0),     id_categoria INT UNSIGNED NOT NULL,   FOREIGN KEY (id_categoria) REFERENCES cat egoria(id) );show tables;
+
+
+show tables;
+ERROR 1046 (3D000): No database selected
+MySQL [(none)]> show tables;CREATE TABLE pieza (   id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,   nombre V ARCHAR(100) NOT NULL,   color VARCHAR(50) NOT NULL,   precio DECIMAL(7,2) NOT NULL CHECK (pre cio > 0),     id_categoria INT UNSIGNED NOT NULL,   FOREIGN KEY (id_categoria) REFERENCES cat egoria(id) ););
+
+
+  FOREIGN KEY (id_categoria) REFERENCES categoria(id) INT UNSIGNED NOT NULL,precio DECIMAL(7,2) NOT NULL CHECK (precio > 0), color VARCHAR(50) NOT NULL,nombre VARCHAR(10id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,CREATE TABLE pieza (categoria (   id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,   nomb re VARCHAR(100) NOT NULL ););
+  nombre VARCHAR(100) NOT NULLid INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,CREATE TABLE categoria (use proveedoresshow databases;CREATE DATABASE proveedores CHARSET utf8mb4;DROP DATABASE IF EXISTS proveedores; CREATE DATABASE proveedores CHARSET utf8mb4;show databases;grant all privileges on prueba.* to 'usuario'@'%';'';dt';show databases;CREATE DATABASE proveedores CHARSET utf8mb4;DROP DATABASE IF EXIST proveedores;S CREATE DATABASE proveedores CHARSET utf8mb4;show databases;use proveedoresCREATE TABLE categoria (  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,nombre VARCHAR(100) NOT NULL);CREATE TABLE categoria (   id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,   nomb re VARCHAR(100) NOT NULL );pieza (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,nombre VARCHAR(100) NOT NULL,id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,CREATE TABLE pieza (categoria (   id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,   nomb re VARCHAR(100) NOT NULL ););
+  nombre VARCHAR(100) NOT NULLid INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,CREATE TABLE categoria (use proveedoresshow databases;CREATE DATABASE proveedores CHARSET utf8mb4;DROP DATABASE IF EXISTS proveedores; S CREATE DATABASE proveedores CHARSET utf8mb4;show databases;use proveedoresCREATE TABLE categoria (  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,nombre VARCHAR(100) NOT NULL);CREATE TABLE categoria (   id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,   nomb re VARCHAR(100) NOT NULL );pieza (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,nombre VARCHAR(100) NOT NULL,color VARCHAR(5precio DECIMAL(7,2) NOT NULL CHECK (precio > 0), id_categoria INT UNSIGNED NOT NULL,FOREIGN KEY () REFERENCES categoria(id));CREATE TABLE pieza (   id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,   nombre V ARCHAR(100) NOT NULL,   color VARCHAR(50) NOT NULL,   precio DECIMAL(7,2) NOT NULL CHECK (pre cio > 0),     id_categoria INT UNSIGNED NOT NULL,   FOREIGN KEY (id_categoria) REFERENCES cat egoria(id) );show tables;
+
+
+use rproveedores
+Reading table information for completion of table and column names
+You can turn off this feature to get a quicker startup with -A
+
+Database changed
+MySQL [proveedores]> use proveedoresshow tables;
++-----------------------+
+| Tables_in_proveedores |
++-----------------------+
+| categoria             |
+| pieza                 |
++-----------------------+
+2 rows in set (0,002 sec)
+
+MySQL [proveedores]> exit
+Bye
+usuario@PC08:~$ mysql -h 127.0.0.1 -P 3306  -u root -pusuarioroot
+Enter password: 
+Welcome to the MariaDB monitor.  Commands end with ; or \g.
+Your MySQL connection id is 12
+Server version: 26.10.0 MySQL Community Server - GPL
+
+Copyright (c) 2000, 2018, Oracle, MariaDB Corporation Ab and others.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+MySQL [(none)]> DROP DATABASE IF EXISTS agencia;
+Query OK, 0 rows affected, 1 warning (0,005 sec)
+
+MySQL [(none)]> CREATE DATABASE agencia CHARSET utf8mb4;
+Query OK, 1 row affected (0,012 sec)
+
+MySQL [(none)]> USE agencia;
+Database changed
+MySQL [agencia]> 
+MySQL [agencia]> select user , host from mysql.user;
++------------------+-----------+
+| user             | host      |
++------------------+-----------+
+| root             | %         |
+| usuario          | %         |
+| mysql.infoschema | localhost |
+| mysql.session    | localhost |
+| mysql.sys        | localhost |
+| root             | localhost |
++------------------+-----------+
+6 rows in set (0,001 sec)
+
+MySQL [agencia]> grant  privileges on agencia.* to 'usuario';
+ERROR 3619 (HY000): Illegal privilege level specified for PRIVILEGES
+MySQL [agencia]> grant privileges on agencia.* to 'usuario';t pa l l 
+Query OK, 0 rows affected (0,008 sec)
+
+MySQL [agencia]> show grants gfor usuario
+    -> ^C
+MySQL [agencia]> show grants for usuario;
++------------------------------------------------------+
+| Grants for usuario@%                                 |
++------------------------------------------------------+
+| GRANT USAGE ON *.* TO `usuario`@`%`                  |
+| GRANT ALL PRIVILEGES ON `agencia`.* TO `usuario`@`%` |
+| GRANT ALL PRIVILEGES ON `prueba`.* TO `usuario`@`%`  |
++------------------------------------------------------+
+3 rows in set (0,001 sec)
+
+MySQL [agencia]> ^DBye
+usuario@PC08:~$ 0use proveedores
+-bash: use: orden no encontrada
+usuario@PC08:~$ use proveedoresmysql -h 127.0.0.1 -P 3306  -u root -pusuarioroot
+Enter password: 
+Welcome to the MariaDB monitor.  Commands end with ; or \g.
+Your MySQL connection id is 15
+Server version: 26.10.0 MySQL Community Server - GPL
+
+Copyright (c) 2000, 2018, Oracle, MariaDB Corporation Ab and others.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+MySQL [(none)]> use proveedores
+Reading table information for completion of table and column names
+You can turn off this feature to get a quicker startup with -A
+
+Database changed
+MySQL [proveedores]> DROP DATABASE IF EXISTS proveedores;
+Query OK, 2 rows affected (0,076 sec)
+
+MySQL [(none)]> CREATE DATABASE proveedores CHARSET utf8mb4;
+Query OK, 1 row affected (0,010 sec)
+
+MySQL [(none)]> USE proveedores;
+Database changed
+MySQL [proveedores]> 
+MySQL [proveedores]> CREATE TABLE categoria (
+    ->   id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    ->   nombre VARCHAR(100) NOT NULL
+    -> );
+Query OK, 0 rows affected (0,032 sec)
+
+MySQL [proveedores]> 
+MySQL [proveedores]> CREATE TABLE pieza (
+    ->   id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    ->   nombre VARCHAR(100) NOT NULL,
+    ->   color VARCHAR(50) NOT NULL,
+    ->   precio DECIMAL(7,2) NOT NULL,  
+    ->   id_categoria INT UNSIGNED NOT NULL,
+    ->   FOREIGN KEY (id_categoria) REFERENCES categoria(id)
+    ->   ON DELETE RESTRICT
+    ->   ON UPDATE RESTRICT
+    -> );
+Query OK, 0 rows affected (0,049 sec)
+
+MySQL [proveedores]> INSERT INTO categoria VALUES (1, 'Categoria A');
+Query OK, 1 row affected (0,008 sec)
+
+MySQL [proveedores]> INSERT INTO categoria VALUES (2, 'Categoria B');
+Query OK, 1 row affected (0,009 sec)
+
+MySQL [proveedores]> INSERT INTO categoria VALUES (3, 'Categoria C');
+Query OK, 1 row affected (0,009 sec)
+
+MySQL [proveedores]> 
+MySQL [proveedores]> INSERT INTO pieza VALUES (1, 'Pieza 1', 'Blanco', 25.90, 1);
+Query OK, 1 row affected (0,008 sec)
+
+MySQL [proveedores]> INSERT INTO pieza VALUES (2, 'Pieza 2', 'Verde', 32.75, 1);
+Query OK, 1 row affected (0,008 sec)
+
+MySQL [proveedores]> INSERT INTO pieza VALUES (3, 'Pieza 3', 'Rojo', 12.00, 2);
+Query OK, 1 row affected (0,007 sec)
+
+MySQL [proveedores]> INSERT INTO pieza VALUES (4, 'Pieza 4', 'Azul', 24.50, 2);
+Query OK, 1 row affected (0,008 sec)
+
+MySQL [proveedores]> 
