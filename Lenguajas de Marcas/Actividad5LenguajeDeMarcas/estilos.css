@@ -56,10 +56,30 @@ accent-color:rgb(255, 0, 128);
 }
 
 
-h3::before{
+h3::before {
 
-content:🕹️;
-color: aquamarine;
+content:"💀";
 margin-right: 5px;
+
+}
+
+.btn-comprar::after {
+
+content:" [En stock]";
+color: rgb(44, 247, 61);
+font-size: 12px;
+}
+
+#ficha-destacada p::first-letter{
+
+font-size: 2em;
+font-weight: bold;
+
+}
+
+body::selection{
+
+background-color: rgb(5, 5, 5);
+color: rgb(255, 251, 0);
 
 }
